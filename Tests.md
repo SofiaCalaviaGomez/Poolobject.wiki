@@ -1,5 +1,3 @@
-Aquí tienes una descripción detallada de cada uno de los tests implementados en la clase ReusablePoolTest para la wiki del proyecto:
-
 ## Tests de ReusablePool
 
 ### testGetInstance
