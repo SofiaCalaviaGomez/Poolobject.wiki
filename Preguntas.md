@@ -24,8 +24,11 @@ Se puede ver en la parte superior del readme del respositorio.
 ![image](https://github.com/user-attachments/assets/e2069fcc-8928-4ed2-afbc-496b2ac0595d)
 
 ### ¿Cuál es el esfuerzo invertido en realizar la actividad?
+En esta actividad hemos realizado un total de 20 commits lo que ha supuesto un tiempo total de 12 horas reartidas entre los 4 participantes
 ### ¿Cuál es el número de fallos encontrados en el código original?
+No hemos encontrado fallos en el codigo original sin embargo tuvimos problemas con el "Dependency graph" los cuales conseguimos corregir modificando la configuración de nuestro fork.
 ### ¿El proceso de integración continua realizado ha sido de calidad?
+Pese a no tener ningún fallo a la hora de ejecutar las pruebas no hemos conseguido mas de un 66% en el codecov por lo que en este aspecto la calidad no es la máxima posible, por otro lado gracias a la cantidad de commits realizados hemos podido llevar un buen seguimiento del desarrollo de la actividad lo que ha facilitado con creces la correccion de errores y el avance de la practica
 
 
 
