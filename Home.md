@@ -13,7 +13,7 @@ El objetivo es establecer un caso de estudio dummy que sirva para caracterizar y
 
 _**(a) Descripción del caso de estudio**_
 
-Dado un código de ejemplo del patrón diseño creacional Pool Object, se debe crear una batería de pruebas tal que las coberturas de sus clases sean del 100%. El código de las clases se puede obtener en el repositorio https://github.com/clopezno/poolobject. La batería de pruebas JUnit debe estar contenida en la clase _test.java.ubu.gii.dass.c01.ReuseblePoolTest.java_.
+Dado un código de ejemplo del patrón diseño creacional Pool Object, se debe crear una batería de pruebas tal que las coberturas de sus clases sean del 100%. El código de las clases se puede obtener en el repositorio https://github.com/clopezno/poolobject. La batería de pruebas JUnit debe estar contenida en la clase `test.java.ubu.gii.dass.c01.ReuseblePoolTest.java`.
 
 
  # Objetivos 
