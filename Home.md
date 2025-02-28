@@ -9,7 +9,7 @@ Realizada por:
 
 # Enunciado
 En la práctica se va simular un pequeño desarrollo de un producto software para realizar mediciones sobre él.
-El objetivo es establecer un caso de estudio dummy que sirva para caracterizar y evaluar tanto el producto desarrollado como el proceso colaborativo seguido. En concreto el producto software es un código de test y el **proceso es el análisis de la cobertura de pruebas en el tiempo.**
+El objetivo es establecer un caso de estudio dummy que sirva para caracterizar y evaluar tanto el producto desarrollado como el proceso colaborativo seguido. En concreto el **producto software es un código de test** y el **proceso es el análisis de la cobertura de pruebas en el tiempo.**
 
 _**(a) Descripción del caso de estudio**_
 
