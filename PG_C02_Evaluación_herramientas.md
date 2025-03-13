@@ -2,8 +2,7 @@
 |----------------------------|--------|----------|--------------|-----------|
 | Lenguajes de programación soportados	         |        | 	     |		        |	        | 
 | Características ofrecidas	         |        | 	     |		        |	        | 
-| Independencia de la Herramienta o 
-Accesibilidad desde Servicio en la Nube	         |        | 	     |		        |	        | 
+| Independencia de la Herramienta o Accesibilidad desde Servicio en la Nube	         |        | 	     |		        |	        | 
 | Exportación de resultados	         |        | 	     |		        |	        | 
 | Reglas de análisis	         |        | 	     |		        |	        | 
 | Cantidad de métricas	         |        | 	     |		        |	        | 
