@@ -1,7 +1,7 @@
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
 | Lenguajes de programación soportados	         |        | 10+	     |	10+	        |	        | 
-| Características ofrecidas	         |        | 4/6	     |		        |	        | 
+| Características ofrecidas	         |        | 4/6	     |	10	        |	        | 
 | Independencia de la Herramienta o Accesibilidad desde Servicio en la Nube	         |         | Cloud	     |	Cloud	        |	        | 
 | Exportación de resultados	         |        | Verdadero	     |	Verdadero	        |	        | 
 | Reglas de análisis	         |        | Falso	     |	Verdadero	        |	        | 
