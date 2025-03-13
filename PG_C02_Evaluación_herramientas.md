@@ -2,7 +2,7 @@
 |----------------------------|--------|----------|--------------|-----------|
 | Lenguajes de programación soportados	         |        | 10+	     |		        |	        | 
 | Características ofrecidas	         |        | 4/6	     |		        |	        | 
-| Independencia de la Herramienta o Accesibilidad desde Servicio en la Nube	         | Cloud        | 	     |		        |	        | 
+| Independencia de la Herramienta o Accesibilidad desde Servicio en la Nube	         |         | Cloud	     |		        |	        | 
 | Exportación de resultados	         |        | Verdadero	     |		        |	        | 
 | Reglas de análisis	         |        | Falso	     |		        |	        | 
 | Cantidad de métricas	         |        | 15+	     |		        |	        | 
