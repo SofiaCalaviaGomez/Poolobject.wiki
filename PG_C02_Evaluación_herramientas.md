@@ -1,11 +1,11 @@
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
-| Lenguajes de programación soportados	         |        | 10+	     |	10+	        |	        | 
-| Características ofrecidas	         |        | 4/6	     |	10	        |	        | 
-| Independencia de la Herramienta o Accesibilidad desde Servicio en la Nube	         |         | Cloud	     |	Cloud	        |	        | 
-| Exportación de resultados	         |        | Verdadero	     |	Verdadero	        |	        | 
-| Reglas de análisis	         |        | Falso	     |	Verdadero	        |	        | 
-| Cantidad de métricas	         |        | 15+	     |	+10	        |	        | 
-| Badges	         |        | Falso	     |	Verdadero	        |	        | 
+| Lenguajes de programación soportados	         |[40](https://docs.codacy.com/getting-started/supported-languages-and-tools/)       | 10+	     |	10+	        |	        | 
+| Características ofrecidas	         |4        | 4/6	     |	10	        |	        | 
+| Independencia de la Herramienta o Accesibilidad desde Servicio en la Nube	         | [Ambos](https://docs.codacy.com/v4.0/related-tools/local-analysis/running-local-analysis/)        | Cloud	     |	Cloud	        |	        | 
+| Exportación de resultados	         | Falso       | Verdadero	     |	Verdadero	        |	        | 
+| Reglas de análisis	         | [Verdadero](https://docs.codacy.com/repositories-configure/configuring-code-patterns/)       | Falso	     |	Verdadero	        |	        | 
+| Cantidad de métricas	         | 8        | 15+	     |	+10	        |	        | 
+| Badges	         | [Verdadero](https://docs.codacy.com/getting-started/adding-a-codacy-badge/)       | Falso	     |	Verdadero	        |	        | 
 
 ** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
