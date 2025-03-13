@@ -53,4 +53,25 @@
 | Tipo medida          | Nominal |
 | Fuente de medición   | Documentación oficial de cada herramienta. |
 
+| Nombre medida 6      | Cantidad de métricas						  |
+|----------------------|--------------------------|
+| Propósito            | ¿Cuántas métricas es capaz de soportar la herramienta?                         |
+| Método de aplicación | Contabilizar el número de métricas de calidad soportadas.                         |
+| Medición fórmula     | X = *número de métricas contadas*.                         |
+| Interpretación       | 0 <= X, a mayor número mejor es la herramienta .                        |
+| Tipo escala          | Ratio.                         |
+| Tipo medida          | Cuantitativa.                         |
+| Fuente de medición   | Documentación oficial de cada herramienta.                         |
+
+| Nombre medida 7      | Badges |
+|----------------------|--------------------------|
+| Propósito            | ¿Permite la generación de Badges? |
+| Método de aplicación | Comprobación de la herramienta para el soporte de la creación de uno o más badges. |
+| Medición fórmula     | X = *Verdadero* o *Falso*. |
+| Interpretación       | - Si X = *Verdadero*, si permite la configuración. <br> - Si X = *Falso*, si no la permite.         |
+| Tipo escala          | Booleana, 2 valores: *Verdadero* o *Falso*. |
+| Tipo medida          | Nominal. |
+| Fuente de medición   | Documentación oficial de cada herramienta. |
+
+
 
