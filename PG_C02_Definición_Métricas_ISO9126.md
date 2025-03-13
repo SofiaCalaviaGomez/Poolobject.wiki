@@ -1,76 +1,77 @@
 
-| Cobertura de metricas(Funcionalidad | 						  |
+| Nombre medida 1      | Lenguajes de programación soportados						  |
 |----------------------|--------------------------|
-| Propósito            |  Evaluar la cantidad y variedad sde metricas avanzadas                       |
-| Método de aplicación |   Analisis de la documentacion de la herramienta                       |
-| Medición fórmula     |   Numero de metricas soportadas                       |
-| Interpretación       |   Mayor valor indica mejor cobertura                       |
-| Tipo escala          |   Absoluta                       |
-| Tipo medida          |   Cuantitativa                       |
-| Fuente de medición   |   Documentacion oficial                       |
+| Propósito            |Evaluar el número de lenguajes soportados por la herramienta.              |
+| Método de aplicación |Obtención del número de lenguajes soportados por la herramienta.  |
+| Medición fórmula     |*Número de lenguajes*.                        |
+| Interpretación       |0 <= X, Cuanto mayor sea X, mejor.|
+| Tipo escala          |Ratio.|
+| Tipo medida          |X = Cuantitativa|
+| Fuente de medición   |Documentación oficial de cada herramienta.|
 
 
 
-| Precisión de los análisis     | 						  |
+| Nombre medida 2      | 	Características ofrecidas					  |
 |----------------------|--------------------------|
-| Propósito            |  Determinar la exactitud de los reportes generados                        |
-| Método de aplicación |  Comparacion con reportes manuales o de referencia                        |
-| Medición fórmula     |  (1-(Falsos positivos + Falsos negativos)/Total de casos)*100%                        |
-| Interpretación       |   Valores altos indican mayor precisión                       |
-| Tipo escala          |   Porcentual                       |
-| Tipo medida          |   Cuantitativa                       |
-| Fuente de medición   |   Resultados de la herramienta                       |
+| Propósito            | Número de características ofrecidas en la ISO9126 soporta la herramienta.                    |
+| Método de aplicación |   Cuenta el número de características soportadas.                       |
+| Medición fórmula     |*Número de características*.                       |
+| Interpretación       |  0 <= X, Cuanto mayor sea X, mejor.                    |
+| Tipo escala          |     Ratio.                     |
+| Tipo medida          | Cuantitativa.                   |
+| Fuente de medición   |      Documentación oficial de cada herramienta.                     |
 
 
-| Tiempo de ejecución      | 						  |
+
+| Nombre medida 3      | Independencia de la Herramienta o Accesibilidad desde Servicio en la Nube						  |
 |----------------------|--------------------------|
-| Propósito            |  Medir la rapidez del análisis                        |
-| Método de aplicación |  Pruebas en código de referencia                        |
-| Medición fórmula     |  Tiempo total en segundos o milisegundos                        |
-| Interpretación       |  Menor tiempo es mejor                        |
-| Tipo escala          |  Absoluta                        |
-| Tipo medida          |  Cuantitativa                        |
-| Fuente de medición   |  Pruebas de rendimiento                        |
+| Propósito            |Evaluar si la herramienta de análisis de calidad de código es independiente y puede ejecutarse localmente, o si está exclusivamente accesible a través de un servicio en la nube.                          |
+| Método de aplicación | Revisar la documentación de la herramienta para determinar si puede instalarse y ejecutarse localmente o si depende exclusivamente de servicios en la nube. También se puede verificar a través de la configuración y opciones de implementación proporcionadas por la herramienta.                         |
+| Medición fórmula     | Aplicación en *Local*, *Cloud*, o *Ambos*. |
+| Interpretación       |- *Local*, indica que la herramienta es completamente independiente y puede ejecutarse localmente.<br>- *Cloud*, indica que la herramienta solo está disponible a través de un servicio en la nube y no puede utilizarse de forma local.<br>- *Ambos*, indica que la herramienta puede funcionar tanto localmente como a través de un servicio en la nube.                          |
+| Tipo escala          |Nominal.                   |
+| Tipo medida          |Métrica cualitativa.                         |
+| Fuente de medición   |Documentación oficial de cada herramienta y configuración de la aplicación.                           |
 
 
-| Consumo de recursos      | 						  |
+| Nombre medida 4      | Exportación de resultados					  |
 |----------------------|--------------------------|
-| Propósito            |  Evaluar el impacto en memoria y CPU                        |
-| Método de aplicación |  Monitorización del sistema                        |
-| Medición fórmula     |  Uso de CPU (%) y RAM(MB) durante el análisis                        |
-| Interpretación       |  Menores valores indican mayor eficiencia                        |
-| Tipo escala          |  Absoluta                        |
-| Tipo medida          |  Cuantitativa                        |
-| Fuente de medición   |  Herramientas de monitoreo                        |
+| Propósito            | ¿Permite generar informes automáticos en distintos formatos?                          |
+| Método de aplicación | Comprobar si la herramienta nos da la posibilidad de exportar un reporte sobre el proyecto evaluado en uno o más formatos.                 |
+| Medición fórmula     | X = *Verdadero* o *Falso*.                          |
+| Interpretación       | - Si X = *Verdadero*, permite hacer reportes <br> - Si X = *Falso*, no permite hacer reportes.                          |
+| Tipo escala          | Booleana, 2 valores: *Verdadero* o *Falso*.                         |
+| Tipo medida          | Nominal.                         |
+| Fuente de medición   | Documentación oficial de cada herramienta o prueba de la herramienta.                         |
 
 
-| Interfaz de usuario      | 						  |
+| Nombre medida 5      | Reglas de análisis |
 |----------------------|--------------------------|
-| Propósito            |   Analizar la facilidad de uso                       |
-| Método de aplicación |  Encuestas a usuarios / Evaluación heurística                       |
-| Medición fórmula     |  Puntuacion en escala de 1 a 5                        |
-| Interpretación       |  Valores altos indican mejor usabilidad                        |
-| Tipo escala          |  Ordinal                        |
-| Tipo medida          |  Cualitativa                        |
-| Fuente de medición   |  Opinión de usuarios / UX testing                        |
+| Propósito            | Permisibilidad de la herramienta para configurar reglas de análisis y calidad. |
+| Método de aplicación | Debemos comprobar si la herramienta permite la configuración y/o modificación de las reglas de análisis y calidad. |
+| Medición fórmula     | X = *Verdadero* o *Falso*. |
+| Interpretación       | - Si X = *Verdadero*, si permite la configuración. <br> - Si X = *Falso*, si no la permite. |
+| Tipo escala          | Booleana, 2 valores: *Verdadero* o *Falso*. |
+| Tipo medida          | Nominal |
+| Fuente de medición   | Documentación oficial de cada herramienta. |
 
 
-| Compatibilidad con plataformas      | 						  |
+| Nombre medida 6      | Cantidad de métricas						  |
 |----------------------|--------------------------|
-| Propósito            |  Verificar la adaptabilidad a distintos sistemas                        |
-| Método de aplicación |  Prueba con diferentes entornos                        |
-| Medición fórmula     |  Número de plataformas soportadas                        |
-| Interpretación       |  Mayor número indica mejor compatibilidad                        |
-| Tipo escala          |  Absoluta                        |
-| Tipo medida          |  Cuantitativa                        |
-| Fuente de medición   |  Documentacion y pruebas                        |
+| Propósito            | ¿Cuántas métricas es capaz de soportar la herramienta?                         |
+| Método de aplicación | Contabilizar el número de métricas de calidad soportadas.                         |
+| Medición fórmula     | X = *número de métricas contadas*.                         |
+| Interpretación       | 0 <= X, a mayor número mejor es la herramienta .                        |
+| Tipo escala          | Ratio.                         |
+| Tipo medida          | Cuantitativa.                         |
+| Fuente de medición   | Documentación oficial de cada herramienta.                         |
 
-| Frecuencia de actualizaciones     | 						  |
+| Nombre medida 7      | Badges |
 |----------------------|--------------------------|
-| Propósito            |  Evaluar la mantenibilidad de la herramienta                        |
-| Método de aplicación |  Análisis del historial de versiones                        |
-| Medición fórmula     |  Número de actualizaciones por año                        |
-| Interpretación       |  Mayor valor indica mejor mantenimiento                        |
-| Tipo escala          |  Absoluta                        |
-| Tipo medida          |  Cuantitativa                        |
-| Fuente de medición   |  Historial de versiones                        |
+| Propósito            | ¿Permite la generación de Badges? |
+| Método de aplicación | Comprobación de la herramienta para el soporte de la creación de uno o más badges. |
+| Medición fórmula     | X = *Verdadero* o *Falso*. |
+| Interpretación       | - Si X = *Verdadero*, si permite la configuración. <br> - Si X = *Falso*, si no la permite.         |
+| Tipo escala          | Booleana, 2 valores: *Verdadero* o *Falso*. |
+| Tipo medida          | Nominal. |
+| Fuente de medición   | Documentación oficial de cada herramienta. |
