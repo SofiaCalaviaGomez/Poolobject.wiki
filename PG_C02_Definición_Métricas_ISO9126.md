@@ -11,66 +11,66 @@
 
 
 
-| Nombre medida 2      | 						  |
+| Precisión de los análisis     | 						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |  Determinar la exactitud de los reportes generados                        |
+| Método de aplicación |  Comparacion con reportes manuales o de referencia                        |
+| Medición fórmula     |  (1-(Falsos positivos + Falsos negativos)/Total de casos)*100%                        |
+| Interpretación       |   Valores altos indican mayor precisión                       |
+| Tipo escala          |   Porcentual                       |
+| Tipo medida          |   Cuantitativa                       |
+| Fuente de medición   |   Resultados de la herramienta                       |
 
 
-| Nombre medida 3      | 						  |
+| Tiempo de ejecución      | 						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |  Medir la rapidez del análisis                        |
+| Método de aplicación |  Pruebas en código de referencia                        |
+| Medición fórmula     |  Tiempo total en segundos o milisegundos                        |
+| Interpretación       |  Menor tiempo es mejor                        |
+| Tipo escala          |  Absoluta                        |
+| Tipo medida          |  Cuantitativa                        |
+| Fuente de medición   |  Pruebas de rendimiento                        |
 
 
-| Nombre medida 4      | 						  |
+| Consumo de recursos      | 						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |  Evaluar el impacto en memoria y CPU                        |
+| Método de aplicación |  Monitorización del sistema                        |
+| Medición fórmula     |  Uso de CPU (%) y RAM(MB) durante el análisis                        |
+| Interpretación       |  Menores valores indican mayor eficiencia                        |
+| Tipo escala          |  Absoluta                        |
+| Tipo medida          |  Cuantitativa                        |
+| Fuente de medición   |  Herramientas de monitoreo                        |
 
 
-| Nombre medida 5      | 						  |
+| Interfaz de usuario      | 						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |   Analizar la facilidad de uso                       |
+| Método de aplicación |  Encuestas a usuarios / Evaluación heurística                       |
+| Medición fórmula     |  Puntuacion en escala de 1 a 5                        |
+| Interpretación       |  Valores altos indican mejor usabilidad                        |
+| Tipo escala          |  Ordinal                        |
+| Tipo medida          |  Cualitativa                        |
+| Fuente de medición   |  Opinión de usuarios / UX testing                        |
 
 
-| Nombre medida 6      | 						  |
+| Compatibilidad con plataformas      | 						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |  Verificar la adaptabilidad a distintos sistemas                        |
+| Método de aplicación |  Prueba con diferentes entornos                        |
+| Medición fórmula     |  Número de plataformas soportadas                        |
+| Interpretación       |  Mayor número indica mejor compatibilidad                        |
+| Tipo escala          |  Absoluta                        |
+| Tipo medida          |  Cuantitativa                        |
+| Fuente de medición   |  Documentacion y pruebas                        |
 
-| Nombre medida 7     | 						  |
+| Frecuencia de actualizaciones     | 						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |  Evaluar la mantenibilidad de la herramienta                        |
+| Método de aplicación |  Análisis del historial de versiones                        |
+| Medición fórmula     |  Número de actualizaciones por año                        |
+| Interpretación       |  Mayor valor indica mejor mantenimiento                        |
+| Tipo escala          |  Absoluta                        |
+| Tipo medida          |  Cuantitativa                        |
+| Fuente de medición   |  Historial de versiones                        |
