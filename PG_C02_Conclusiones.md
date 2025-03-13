@@ -65,20 +65,29 @@ SonarQube:
 Ventajas: Soporte multilenguaje, detección automática de problemas, informes detallados, integración con CI/CD, y monitoreo de deuda técnica.
 Desventajas: Configuración compleja, requiere recursos significativos, y coste de las versiones avanzadas.
 Recomendaciones: Personalizar reglas, integrar en CI/CD, y evaluar el coste-beneficio.
+
+
 Codebeat:
 
 Ventajas: Soporte multilenguaje, personalización de métricas, informes detallados, y facilidad de uso.
 Desventajas: Coste y necesidad de complementar con revisiones manuales.
 Recomendaciones: Personalizar métricas, integrarlo con otros procesos de revisión, y evaluar el coste-beneficio.
+
+
 Codacy:
 
 Ventajas: Amplia cobertura de lenguajes, integración continua, retroalimentación inmediata, y enfoque en seguridad del código.
 Desventajas: Falta de exportación de datos y dependencia de herramientas externas para ello.
 Recomendaciones: Utilizar para mejorar eficiencia, reducir errores, y mejorar la calidad del software.
+
+
 Code Climate:
 
 Ventajas: Integración con flujos de trabajo modernos, generación de reportes, monitoreo de métricas clave, y facilidad de integración.
 Desventajas: Similar a otras herramientas en el mercado, pero destaca por su combinación de características.
 Recomendaciones: Usar para anticiparse a problemas técnicos, mejorar la eficiencia del equipo, y asegurar la mantenibilidad del código.
+
+
 Resumen
+
 Cada una de estas herramientas ofrece ventajas específicas que pueden ayudar a mejorar la calidad del código y la eficiencia del desarrollo. La elección de la herramienta adecuada dependerá de las necesidades específicas del proyecto y del equipo, así como del presupuesto disponible. Personalizar las configuraciones, integrarlas en los procesos de CI/CD, y evaluar el coste-beneficio son pasos clave para maximizar los beneficios de estas herramientas
