@@ -1,7 +1,7 @@
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
 | Lenguajes de programación soportados	         |[40](https://docs.codacy.com/getting-started/supported-languages-and-tools/)       | 9(https://docs.codacy.com/getting-started/supported-languages-and-tools/)  	     |	[10+](https://hub.codebeat.co/docs/language-supported)	        |	        | 
-| Características ofrecidas	         |4        | 4/6 (https://github.com/marketplace/codebeat?utm_source=chatgpt.com)	     |	[10](https://codeclimate.com/?utm_source=chatgpt.com)	        |	        | 
+| Características ofrecidas	         |4        | [4/6] (https://github.com/marketplace/codebeat?utm_source=chatgpt.com)	     |	[10](https://codeclimate.com/?utm_source=chatgpt.com)	        |	        | 
 | Independencia de la Herramienta o Accesibilidad desde Servicio en la Nube	         | [Ambos](https://docs.codacy.com/v4.0/related-tools/local-analysis/running-local-analysis/)        | Cloud(https://codebeat.co/a/andrespuentesg/projects)	     |	[Cloud](https://codeclimate.com/sei/security?utm_source=chatgpt.com)	        |	        | 
 | Exportación de resultados	         | Falso       | Verdadero	     |	[Verdadero](https://docs.codeclimate.com/docs/configuring-test-coverage?utm_source=chatgpt.com)	        |	        | 
 | Reglas de análisis	         | [Verdadero](https://docs.codacy.com/repositories-configure/configuring-code-patterns/)       | Falso	     |	[Verdadero](https://docs.codeclimate.com/?utm_source=chatgpt.com)	        |	        | 
