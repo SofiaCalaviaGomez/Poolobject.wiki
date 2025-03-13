@@ -10,3 +10,14 @@
 | Fuente de medición   |Documentación oficial de cada herramienta.|
 
 
+| Nombre medida 2      | 	Características ofrecidas					  |
+|----------------------|--------------------------|
+| Propósito            | Número de características ofrecidas en la ISO9126 soporta la herramienta.                    |
+| Método de aplicación |   Cuenta el número de características soportadas.                       |
+| Medición fórmula     |*Número de características*.                       |
+| Interpretación       |  0 <= X, Cuanto mayor sea X, mejor.                    |
+| Tipo escala          |     Ratio.                     |
+| Tipo medida          | Cuantitativa.                   |
+| Fuente de medición   |      Documentación oficial de cada herramienta.                     |
+
+
