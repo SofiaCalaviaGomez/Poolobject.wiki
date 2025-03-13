@@ -43,3 +43,14 @@
 | Fuente de medición   | Documentación oficial de cada herramienta o prueba de la herramienta. 
 
 
+| Nombre medida 5      | Reglas de análisis |
+|----------------------|--------------------------|
+| Propósito            | Permisibilidad de la herramienta para configurar reglas de análisis y calidad. |
+| Método de aplicación | Debemos comprobar si la herramienta permite la configuración y/o modificación de las reglas de análisis y calidad. |
+| Medición fórmula     | X = *Verdadero* o *Falso*. |
+| Interpretación       | - Si X = *Verdadero*, si permite la configuración. <br> - Si X = *Falso*, si no la permite. |
+| Tipo escala          | Booleana, 2 valores: *Verdadero* o *Falso*. |
+| Tipo medida          | Nominal |
+| Fuente de medición   | Documentación oficial de cada herramienta. |
+
+
