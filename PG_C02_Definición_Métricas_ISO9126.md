@@ -1,13 +1,13 @@
 
-| Nombre medida 1      | 						  |
+| Cobertura de metricas(Funcionalidad | 						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |  Evaluar la cantidad y variedad sde metricas avanzadas                       |
+| Método de aplicación |   Analisis de la documentacion de la herramienta                       |
+| Medición fórmula     |   Numero de metricas soportadas                       |
+| Interpretación       |   Mayor valor indica mejor cobertura                       |
+| Tipo escala          |   Absoluta                       |
+| Tipo medida          |   Cuantitativa                       |
+| Fuente de medición   |   Documentacion oficial                       |
 
 
 
