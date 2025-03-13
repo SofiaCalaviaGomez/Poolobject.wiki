@@ -1,6 +1,6 @@
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
-| Lenguajes de programación soportados	         |[40](https://docs.codacy.com/getting-started/supported-languages-and-tools/)       | 10+	     |	10+(https://codeclimate.com/quality?utm_source=chatgpt.com)	        |	        | 
+| Lenguajes de programación soportados	         |[40](https://docs.codacy.com/getting-started/supported-languages-and-tools/)       | 10+	     |	[10+](https://codeclimate.com/quality?utm_source=chatgpt.com)	        |	        | 
 | Características ofrecidas	         |4        | 4/6	     |	10	        |	        | 
 | Independencia de la Herramienta o Accesibilidad desde Servicio en la Nube	         | [Ambos](https://docs.codacy.com/v4.0/related-tools/local-analysis/running-local-analysis/)        | Cloud	     |	Cloud	        |	        | 
 | Exportación de resultados	         | Falso       | Verdadero	     |	Verdadero	        |	        | 
