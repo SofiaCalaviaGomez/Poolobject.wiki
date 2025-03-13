@@ -1,25 +1,25 @@
 ## Conclusiones SonarQube
 SonarQube es una herramienta de análisis estático de código que ayuda a los desarrolladores a mejorar la calidad del software mediante la detección de errores, vulnerabilidades y problemas de mantenimiento. A continuación, se presentan las principales ventajas y desventajas de su uso:
 
-Ventajas:
-Soporte Multilenguaje: SonarQube es compatible con una amplia variedad de lenguajes de programación, incluyendo Java, Python, JavaScript, C/C++, PHP, entre otros1.
-Detección Automática de Problemas: Identifica automáticamente errores, vulnerabilidades y code smells, alertando a los desarrolladores para que los corrijan antes de desplegar el código1.
-Informes Detallados: Genera informes exhaustivos que incluyen métricas de seguridad, fiabilidad, mantenibilidad, cobertura de pruebas y duplicaciones2.
-Integración con CI/CD: Se integra fácilmente en pipelines de CI/CD, como Jenkins, GitHub Actions y GitLab, permitiendo la automatización del análisis de calidad1.
-Monitoreo de Deuda Técnica: Evalúa la complejidad y calidad del código, ayudando a reducir la deuda técnica y mejorar la mantenibilidad del software1.
-Desventajas:
-Configuración Compleja: La personalización de reglas y métricas puede ser complicada y requiere un conocimiento profundo de la herramienta1.
-Requiere Recursos: SonarQube puede consumir una cantidad significativa de recursos del sistema durante el análisis, lo que puede afectar el rendimiento1.
-Coste: Aunque ofrece una versión gratuita, las funcionalidades avanzadas están disponibles en versiones de pago, lo que puede implicar costos adicionales1.
-Impacto en Proyectos Java:
-SonarQube es especialmente útil para proyectos Java debido a su capacidad para identificar problemas de calidad y proporcionar recomendaciones específicas. La herramienta ayuda a mantener un código limpio y seguro, lo que es esencial para la sostenibilidad y escalabilidad de proyectos Java.
+### Ventajas:
+* Soporte Multilenguaje: SonarQube es compatible con una amplia variedad de lenguajes de programación, incluyendo Java, Python, JavaScript, C/C++, PHP, entre otros.
+* Detección Automática de Problemas: Identifica automáticamente errores, vulnerabilidades y code smells, alertando a los desarrolladores para que los corrijan antes de desplegar el código.
+* Informes Detallados: Genera informes exhaustivos que incluyen métricas de seguridad, fiabilidad, mantenibilidad, cobertura de pruebas y duplicaciones.
+* Integración con CI/CD: Se integra fácilmente en pipelines de CI/CD, como Jenkins, GitHub Actions y GitLab, permitiendo la automatización del análisis de calidad.
+* Monitoreo de Deuda Técnica: Evalúa la complejidad y calidad del código, ayudando a reducir la deuda técnica y mejorar la mantenibilidad del software.
 
-Recomendaciones:
+
+### Desventajas:
+* Configuración Compleja: La personalización de reglas y métricas puede ser complicada y requiere un conocimiento profundo de la herramienta1.
+* Requiere Recursos: SonarQube puede consumir una cantidad significativa de recursos del sistema durante el análisis, lo que puede afectar el rendimiento1.
+* Coste: Aunque ofrece una versión gratuita, las funcionalidades avanzadas están disponibles en versiones de pago, lo que puede implicar costos adicionales1.
+* Impacto en Proyectos Java: SonarQube es especialmente útil para proyectos Java debido a su capacidad para identificar problemas de calidad y proporcionar recomendaciones específicas. La herramienta ayuda a mantener un código limpio y seguro, lo que es esencial para la sostenibilidad y escalabilidad de proyectos Java.
+
+
 Para maximizar los beneficios de SonarQube, se recomienda:
-
-Personalizar las Reglas: Ajustar las configuraciones según las necesidades del proyecto.
-Integrar en CI/CD: Utilizar SonarQube en pipelines de CI/CD para automatizar la verificación del código.
-Evaluar el Coste-Beneficio: Considerar el coste de la herramienta en relación con las mejoras en la calidad del código.
+* Personalizar las Reglas: Ajustar las configuraciones según las necesidades del proyecto.
+* Integrar en CI/CD: Utilizar SonarQube en pipelines de CI/CD para automatizar la verificación del código.
+* Evaluar el Coste-Beneficio: Considerar el coste de la herramienta en relación con las mejoras en la calidad del código.
 
 ## Conclusiones Codebeat
 Codebeat es una herramienta eficaz para mejorar la calidad del código, especialmente en proyectos Java. Sus principales ventajas incluyen el soporte para múltiples lenguajes de programación, la capacidad de personalizar métricas, y la generación de informes detallados que ayudan a identificar y corregir problemas de calidad.
