@@ -8,12 +8,12 @@
 
 ***
 ### PG03_Valores umbrales de medidas de código 
-* [Objetivos y requisitos](https://github.com/SofiaCalaviaGomez/Poolobject/wiki/PG03_Objetivos-y-requisitos)
-* [Enunciado](https://github.com/SofiaCalaviaGomez/Poolobject/wiki/PG03_Enunciado)
+* [Objetivos y requisitos](https://github.com/clopezno/poolobject/wiki/PG_C03_Objetivos-y-requisitos)
+* [Enunciado](https://github.com/clopezno/poolobject/wiki/PG_C03_Enunciado)
 * Resultados obtenidos por los estudiantes
-    * [Descripción de componentes](https://github.com/SofiaCalaviaGomez/Poolobject/wiki/PG03_Componentes)
-    * [Intervalos de medidas Orientadas a Objetos](https://github.com/SofiaCalaviaGomez/Poolobject/wiki/PG03_Intervalos)
-    * [Conclusiones](https://github.com/SofiaCalaviaGomez/Poolobject/wiki/PG_C03_Conclusiones)
+    * [Descripción de componentes](https://github.com/clopezno/poolobject/wiki/PG_C03_Componentes)
+    * [Intervalos de medidas Orientadas a Objetos](https://github.com/clopezno/poolobject/wiki/PG_C03_Intervalos)
+    * [Conclusiones](https://github.com/clopezno/poolobject/wiki/PG_C03_Conclusiones)
 
 ***
 ### PG_C04 Evaluación de la facilidad de mantenimiento. Identificación de defectos de código.
