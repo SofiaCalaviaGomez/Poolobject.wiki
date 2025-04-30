@@ -45,3 +45,11 @@ entender la eficiencia y rendimiento del software, asegurando que se cumplan
 mínimamente unos estándares. Por ejemplo, nos permiten tanto encontrar fallos de
 diseño como código complejo y duplicación de código como analizar la cohesión y el
 acoplamiento y realizar futuras revisiones de calidad.
+
+### Pregunta 3
+¿Todos los defectos de código pueden ser localizados con métricas de código? Indica algún ejemplo de los obtenidos después de realizar la práctica
+No, en nuestro caso, el defecto de comentarios (tipo: dentro de clases, medible), lo
+encontramos debido a que en el PMD salían demasiados errores de complejidad, por lo
+que realizando una inspección manual del código nos dimos cuenta de que el método
+que tenía estos errores podía ser dividido en varios métodos reduciéndose así la
+complejidad.
