@@ -72,3 +72,27 @@ Defectos detectados:
 Data Class: Similar a otros objetos de paso de datos, agrupa información sin mucha lógica asociada.
 
 Feature Envy: Probable dependencia excesiva de Move o Board para acceder a datos que podría gestionar internamente.
+
+
+## Estructura repetitiva y acoplamiento – com.chess.engine.classic.pieces
+
+Este paquete contiene clases que representan las piezas del ajedrez (Rey, Reina, Peón, etc.), cada una como una subclase de Piece. Aunque el diseño orientado a objetos permite cierta organización, presenta defectos comunes relacionados con duplicación de lógica y posible jerarquía frágil.
+
+* ### Piece.java (clase base abstracta)
+
+Defectos detectados:
+
+Refused Bequest: Algunas subclases pueden no necesitar todo lo que Piece define, indicando una herencia mal aplicada o demasiado amplia.
+
+Speculative Generality: Existen métodos y atributos que parecen definidos para generalizar funciones que solo ciertas piezas requieren.
+
+Primitive Obsession: Uso intensivo de tipos primitivos (como int para posición) en lugar de estructuras más semánticas.
+
+Subclases: King.java, Queen.java, Rook.java, Knight.java, Bishop.java, Pawn.java
+Defectos detectados:
+
+Duplicated Code: Alta repetición de lógica en métodos calculateLegalMoves() o similares, donde se replica la verificación de condiciones y generación de movimientos.
+
+Switch Statements: Probable uso de condicionales para manejar diferentes tipos de movimientos, en lugar de polimorfismo puro.
+
+Long Method: Métodos de cálculo de movimientos pueden volverse excesivamente largos y difíciles de mantener.
