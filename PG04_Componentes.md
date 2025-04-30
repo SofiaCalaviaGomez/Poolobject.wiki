@@ -39,3 +39,36 @@ Defectos detectados:
 Data Class: Similar a BitBoardV2, actúa más como DTO (Data Transfer Object), sin comportamiento sustancial.
 
 Speculative Generality: Podría estar sobrediseñada para necesidades que no están claras en este contexto específico.
+
+## Complejidad estructural media – com.chess.engine.classic.board
+Este paquete contiene varias clases fundamentales para la representación del tablero y sus movimientos, como Board, Move, BoardUtils y MoveTransition. Aunque el diseño parece más modular que el del paquete bitboards, se pueden identificar varios defectos relevantes.
+
+* ### Board.java
+Defectos detectados:
+
+Large Class: Como clase central del modelo, mantiene y gestiona muchos aspectos del estado del juego, lo que eleva su complejidad.
+
+Divergent Change: Posible indicio de múltiples responsabilidades. Cambios en las reglas del juego o en la representación del tablero pueden impactar simultáneamente varios métodos.
+
+Shotgun Surgery (potencial): Cualquier cambio en el modelo puede implicar modificaciones en múltiples clases, dado su rol central.
+
+* ### BoardUtils.java
+Defectos detectados:
+
+God Class (incipiente): Almacena múltiples utilidades relacionadas con casillas, validaciones, etc., muchas de las cuales podrían distribuirse en clases más especializadas.
+
+Long Method: Algunas funciones estáticas probablemente contienen múltiples bloques if-else o switch, dificultando su lectura.
+
+* ### Move.java
+Defectos detectados:
+
+Middle Man: Puede actuar como intermediario innecesario entre Piece y Board, delegando llamadas en lugar de tener lógica propia relevante.
+
+Speculative Generality: Exceso de abstracción para movimientos que quizás no se implementan completamente (promociones, enroques, etc.).
+
+* ### MoveTransition.java
+Defectos detectados:
+
+Data Class: Similar a otros objetos de paso de datos, agrupa información sin mucha lógica asociada.
+
+Feature Envy: Probable dependencia excesiva de Move o Board para acceder a datos que podría gestionar internamente.
