@@ -54,3 +54,16 @@ encontramos debido a que en el PMD salían demasiados errores de complejidad, po
 que realizando una inspección manual del código nos dimos cuenta de que el método
 que tenía estos errores podía ser dividido en varios métodos reduciéndose así la
 complejidad.
+
+### Pregunta 4
+Respecto a la herramienta InCode ¿Qué fortalezas y debilidades idénticas en su funcionalidad relaciona con la detección de defectos de código?
+
+Fortalezas:
+1. La herramienta se basa en métricas orientadas a objetos para detectar defectos de diseño, lo que la hace efectiva para identificar problemas como la duplicación de código, la violación de la encapsulación y la presencia de métodos en clases inapropiadas.
+2. Además, ayuda a los desarrolladores a comprender y evaluar la calidad del diseño de un proyecto, lo que puede mejorar la eficiencia y la confiabilidad del software.
+
+Debilidades:
+1. Aunque se trate de una herramienta efectiva para detectar algunos defectos de diseño, puede ser insuficiente para detectar otros como el "Shotgun Surgery" y el "Divergent Change", que requieren considerar las probabilidades de propagación de un cambio en el diseño.
+2. La herramienta no tiene en cuenta explícitamente la información de estereotipos UML, que puede ser útil en el proceso de identificación de defectos de diseño.
+3. InCode puede requerir una formación adicional en los desarrolladores para utilizarla de manera efectiva, lo que puede ser un obstáculo para su adopción en algunos entornos.
+
