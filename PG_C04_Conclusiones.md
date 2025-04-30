@@ -23,7 +23,7 @@ Analizar los datos en común
 
 
 ## Preguntas
-#Pregunta 1
+### Pregunta 1
 ¿Es objetiva la identificación de defectos mediante reglas de detección? Es decir, ¿la
 regla de detección puede identificar falsos positivos en las entidades de código?
 
@@ -37,7 +37,7 @@ pero que esto sea válido para el correcto funcionamiento de una aplicación.
 Por lo tanto, las reglas de detección no son 100% objetivas y sí pueden producir falsos
 positivos
 
-#Pregunta 2
+### Pregunta 2
 ¿Ayudan las métricas a localizar defectos de código?
 
 Sí, las métricas ayudan a localizar los defectos de código, ya que en base a estas se puede
